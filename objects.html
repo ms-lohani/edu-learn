@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EduLearn - Education Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fc;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: #243b64;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            position: sticky;
+            top: 0;
+        }
+
+        nav h2 {
+            font-size: 26px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav ul li a:hover {
+            color: #66c2ff;
+        }
+
+        /* Common Sections */
+        section {
+            padding: 100px 20px;
+            text-align: center;
+            min-height: 350px;
+            scroll-margin-top: 65px;
+        }
+
+        h1 {
+            font-size: 40px;
+            color: #243b64;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #555;
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.7;
+        }
+
+        /* Home */
+        #home {
+            padding: 130px 20px;
+        }
+
+        button {
+            background-color: #2878e3;
+            color: white;
+            padding: 14px 30px;
+            border: none;
+            border-radius: 5px;
+            margin-top: 25px;
+            cursor: pointer;
+        }
+
+        /* Courses */
+        #courses {
+            background-color: #e5efff;
+        }
+
+        .course {
+            display: inline-block;
+            background: white;
+            padding: 25px;
+            margin: 15px;
+            width: 220px;
+            border-radius: 10px;
+        }
+
+        .course h3 {
+            color: #243b64;
+            margin-bottom: 10px;
+        }
+
+        /* About */
+        #about {
+            background-color: white;
+        }
+
+        /* Contact */
+        #contact {
+            background-color: #e5efff;
+        }
+
+        footer {
+            background-color: #243b64;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <nav>
+        <h2>EduLearn</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+
+        <h1>Welcome to EduLearn</h1>
+
+        <p>
+            Education is the key to unlocking your potential.
+            Learn new skills, explore exciting subjects, and
+            build a brighter future with our online learning platform.
+            Start your learning journey today!
+        </p>
+
+        <button onclick="location.href='#courses'">
+            Explore Courses
+        </button>
+
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses">
+
+        <h1>Our Courses</h1>
+
+        <p>Explore our popular courses and develop new skills.</p>
+
+        <div class="course">
+            <h3>Web Development</h3>
+            <p>Learn HTML, CSS and JavaScript.</p>
+        </div>
+
+        <div class="course">
+            <h3>Python</h3>
+            <p>Learn programming with Python.</p>
+        </div>
+
+        <div class="course">
+            <h3>Artificial Intelligence</h3>
+            <p>Explore AI and machine learning.</p>
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+
+        <h1>About Us</h1>
+
+        <p>
+            EduLearn is an online educational platform designed
+            to make learning simple, accessible and enjoyable.
+            Our mission is to help students gain knowledge,
+            improve their skills and achieve their goals.
+        </p>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+
+        <h1>Contact Us</h1>
+
+        <p>
+            Have questions or need assistance?
+            We would love to hear from you!
+        </p>
+
+        <p>Email: support@edulearn.com</p>
+        <p>Phone: +92 300 1234567</p>
+
+    </section>
+
+    <footer>
+        <p style="color:white;">
+            © 2026 EduLearn. All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
